@@ -43,6 +43,12 @@ An application for superposing dynamic viscoelastic, stress relaxation, and cree
 
 [Source code](https://github.com/ren3100-git/RheoSuperposition) · [Download for macOS](https://github.com/ren3100-git/RheoSuperposition/releases/latest)
 
+### TimeSenseApp
+
+An application for recording temporal changes in sensory evaluations using sliders and selection buttons. A server runs on a computer, and responses are collected through a browser on an iPad or another device on the same network. Recorded data can be exported as CSV files for TI, TDS, and TCATA analyses.
+
+[Source code](https://github.com/ren3100-git/TimeSenseApp) · [Download for macOS](https://github.com/ren3100-git/TimeSenseApp/releases/latest)
+
 ### Development, distribution, and disclaimer
 
 This software is developed and distributed by an individual developer who is not enrolled in the Apple Developer Program. It is provided as is, without warranties regarding its operation, accuracy, or fitness for a particular purpose. Use of the software is at the user’s own risk. To the extent permitted by applicable law, the developer accepts no liability for damages, data loss, or other adverse consequences arising from the use of, or inability to use, the software.

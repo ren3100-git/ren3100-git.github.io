@@ -46,6 +46,12 @@ Igor pro 9 のグラフ作成に使用可能な command の出力も可能です
 
 [ソースコード](https://github.com/ren3100-git/RheoSuperposition) · [macOS版のダウンロード](https://github.com/ren3100-git/RheoSuperposition/releases/latest)
 
+### TimeSenseApp
+
+スライダーと選択ボタンを用いて感覚評価の時間変化を記録するアプリケーションです。PCでサーバーを起動し、同じネットワーク上のiPad等から回答します。TI・TDS・TCATAの集計用CSVの作成にも対応しています。
+
+[ソースコード](https://github.com/ren3100-git/TimeSenseApp) · [macOS版のダウンロード](https://github.com/ren3100-git/TimeSenseApp/releases/latest)
+
 ### 開発・配布および免責事項
 
 本ソフトウェアは個人が開発・配布しています。開発者はApple Developer Programに登録しておりません。
