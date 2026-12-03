@@ -33,13 +33,13 @@ Keyword: Rheology · Psycho-rheology · Cognition science · Polymer physics · 
 
 ### MCRDP
 
-A graphical application for importing RheoPlus and RheoCompass measurement files and organizing selected variables into Excel workbooks.
+A graphical application for importing RheoPlus and RheoCompass CSV files and organizing selected variables into Excel workbooks. It supports column renaming, data filtering, compact column names with automatic disambiguation, and commands for creating graphs in Igor Pro 9.
 
 [Source code](https://github.com/ren3100-git/MCRDP) · [Download for macOS](https://github.com/ren3100-git/MCRDP/releases/latest)
 
 ### RheoSuperposition
 
-An application for superposing dynamic viscoelastic, stress relaxation, and creep data at a specified reference condition and exporting shift factors and shifted data.
+An application for superposing dynamic viscoelastic, stress relaxation, creep, and custom curves at a specified reference condition. Users can define variables in custom templates and select reference variables for horizontal and vertical shifts. Shift factors, shifted data, and Igor Pro 9 commands can be exported.
 
 [Source code](https://github.com/ren3100-git/RheoSuperposition) · [Download for macOS](https://github.com/ren3100-git/RheoSuperposition/releases/latest)
 
@@ -56,7 +56,7 @@ This software is developed and distributed by an individual developer who is not
 ## Contact
 
 E-mail (Personal): rensato.ut[at]gmail.com
-E-mail (University): sato-ren3100[at]g.ecc.u-toyko.ac.jp
+E-mail (University): sato-ren3100[at]g.ecc.u-tokyo.ac.jp
 
 ## Links
 - [Google Scholar](https://scholar.google.co.jp/citations?user=0wo5w1IAAAAJ&hl=ja&oi=ao)

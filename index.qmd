@@ -35,14 +35,13 @@ lang: ja
 ### MCRDP
 
 Anton Paar 社製 RheoPlus／RheoCompass のcsv ファイルを読み込み、選択した変数をExcelへ整理するGUIアプリケーションです。
-変数名の変更、データのフィルタリング、Igor pro 9 のグラフ作成に使用可能な command の出力も可能です。
+変数名の変更、データのフィルタリング、Igor Pro 9のグラフ作成に使用できるコマンドの出力も可能です。短い列名形式と、重複する列名への連番付与にも対応しています。
 
 [ソースコード](https://github.com/ren3100-git/MCRDP) · [macOS版のダウンロード](https://github.com/ren3100-git/MCRDP/releases/latest)
 
 ### RheoSuperposition
 
-動的粘弾性、応力緩和、クリープのデータを指定した基準条件に重ね合わせ、シフト係数と重ね合わせ後のデータを出力するアプリケーションです。
-Igor pro 9 のグラフ作成に使用可能な command の出力も可能です。
+動的粘弾性、応力緩和、クリープに加え、カスタムテンプレートで定義した変数の曲線を重ね合わせるアプリケーションです。水平・垂直シフトの参照変数を選択し、係数と重ね合わせ後のデータ、Igor Pro 9用コマンドを出力できます。
 
 [ソースコード](https://github.com/ren3100-git/RheoSuperposition) · [macOS版のダウンロード](https://github.com/ren3100-git/RheoSuperposition/releases/latest)
 
@@ -63,7 +62,7 @@ Igor pro 9 のグラフ作成に使用可能な command の出力も可能です
 
 E-mail (Personal): rensato.ut[at]gmail.com
 
-E-mail (University): sato-ren3100[at]g.ecc.u-toyko.ac.jp
+E-mail (University): sato-ren3100[at]g.ecc.u-tokyo.ac.jp
 
 ## 関連リンク
 - [Google Scholar](https://scholar.google.co.jp/citations?user=0wo5w1IAAAAJ&hl=ja&oi=ao)
